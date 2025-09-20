@@ -6,7 +6,7 @@ pipeline {
    stages{
     stage('CompileandRunSonarAnalysis') {
             steps {	
-		sh 'mvn verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -Dsonar.projectKey=asgbuggywebapp98_asgbuggywebapp98 -Dsonar.organization=taxiapp -Dsonar.host.url=https://sonarcloud.io -Dsonar.token=cec25988e7bd6a64ced06c23965a5a6c9f0aea5f'
+		sh 'mvn verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -Dsonar.projectKey=asgbuggywebapp98_asgbuggywebapp98 -Dsonar.organization=asgbuggywebapp98 -Dsonar.host.url=https://sonarcloud.io -Dsonar.token=cec25988e7bd6a64ced06c23965a5a6c9f0aea5f'
 			}
     }
 	stage('RunSCAAnalysisUsingSnyk') {
